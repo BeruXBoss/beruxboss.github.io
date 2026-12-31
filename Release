@@ -6,3 +6,9 @@ Codename: ios
 Architectures: iphoneos-arm64e
 Components: main
 Description: BeruXBoss iOS Repository
+MD5Sum:
+ ea4bdcad27e416e8485aad1983069187 1221 Packages.gz
+ 2bdaf0071426a215160586ea06f6bc8b 2251 Packages
+SHA256:
+ ffa5dbe5ac423ea7909bf38f632e977cdf79f6f75d747c0812610116117914f0 1221 Packages.gz
+ 9e5d3cf0b9ccbb20602cc77449ee26adc2cd1d5673223122eaa409cb462c3583 2251 Packages
