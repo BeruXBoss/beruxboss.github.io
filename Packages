@@ -22,20 +22,22 @@ SileoDepiction: https://jtisvn.github.io/sileodepictions/Cask3.json
 
 Package: com.jtis.axon
 Architecture: iphoneos-arm64e
-Version: 1.5.5
+Version: 2.6
 Section: Tweaks
-Maintainer: JTISVN Repo
-Installed-Size: 692
-Depends: mobilesubstrate, firmware (>= 11.0)
+Maintainer: 刀刀
+Installed-Size: 720
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, firmware (>= 14.0)
 Conflicts: io.ominousness.stackxi, com.thomasfinch.priorityhub, com.ioscreatix.intelixbeta, com.ioscreatix.intelix, com.spiritoflogic.ncunify, com.spiritoflogic.unifyx, com.hidan.nclink10, org.coolstar.ventana-modern, org.coolstar.ventana, org.s1ris.spinxi, com.hk.axon.cn.rl, com.hk.axon.cn, me.nepeta.axon, com.hk.axon, com.alias20.hk.axon, com.qms.axon
-Filename: ./debs/com.jtis.axon_1.5.5_iphoneos-arm64e.deb
-Size: 145480
-MD5sum: ed49762663b760f879e7613a82730cdf
-SHA1: 38b102db843df23bec7bbbf128e20b3b4d377d24
-SHA256: e2a7ca01b1fe3cb6a6cb89f3806ef223192236b65cc736ee0d6c7e3ceb775106
-SHA512: 051bb8372e7c7e9dab8b0ef987010e371d355714827c76f5986702a66da05bc6672901d00fce9cb7922d867abacb11f9b9696aecd9ff72498fbb787db40a0073
-Description: Gom nhóm thông báo trên màn hình khoá - Hỗ trợ IOS 15/16.
-Name: Axon (RootHide)
-Author: Nepeta & Baw Appie
+Filename: ./debs/com.jtis.axon_2.6_iphoneos-arm64e.deb
+Size: 162464
+MD5sum: 13f7c5953007674ba8681fa75fdbf580
+SHA1: ad2c744425c53f02adfaa39df248b9c200646a0f
+SHA256: 1515408675e8a6cac4fa52c4b414f6913f6b0885b344fbaeb97a46e535c4dc0e
+SHA512: 61b0fe2385305a253308f77339a5201fe29ef4050a0efc04200da850ad94c92483afea8b94f3ee13212c94177ec0d555c45c8b222112efb7f583070b96e90ae9
+Description: Gom nhóm và quản lý thông báo gọn gàng trên Màn hình khóa iOS.
+Name: Axon (Roothide)
+Author: Nepeta & daodao
 SileoDepiction: https://jtisvn.github.io/sileodepictions/Axon.json
+Depiction: https://jtisvn.github.io/depictions/Axon.html
 Icon: https://jtisvn.github.io/sectionIcons/Axon.png
