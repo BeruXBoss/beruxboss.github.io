@@ -14,7 +14,7 @@
 body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background-image:radial-gradient(#fff8 0.7px,transparent .8px);background-size:42px 42px;opacity:.12;mask-image:linear-gradient(#000,transparent 75%)}
 a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(1040px,calc(100% - 34px));margin:auto}
 header{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12;position:relative;z-index:3}
-.brand{display:flex;align-items:center;gap:11px;font-weight:900;letter-spacing:.5px}.brand-mark{width:42px;height:42px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(135deg,#4be3ee,#8061ff 65%,#db70c2);color:#0b0a13;font-size:22px;box-shadow:0 0 27px #8b52ff55}.brand small{display:block;font-size:9px;color:#aaa1bd;letter-spacing:2.4px;margin-top:3px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:900;letter-spacing:.5px}.brand-logo{width:42px;height:42px;flex:0 0 42px;border-radius:14px;object-fit:cover;box-shadow:0 0 27px #8b52ff55}.brand-mark{width:42px;height:42px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(135deg,#4be3ee,#8061ff 65%,#db70c2);color:#0b0a13;font-size:22px;box-shadow:0 0 27px #8b52ff55}.brand small{display:block;font-size:9px;color:#aaa1bd;letter-spacing:2.4px;margin-top:3px}
 .nav{display:flex;gap:24px;color:#c2bbd1;font-size:13px}.nav a{transition:color .2s}.nav a:hover{color:var(--cyan)}
 .hero{padding:55px 0 42px;text-align:center;position:relative}.avatar-ring{width:clamp(155px,24vw,210px);height:clamp(155px,24vw,210px);margin:0 auto 25px;padding:4px;border-radius:50%;background:linear-gradient(135deg,var(--cyan),#8364ff 55%,var(--pink));box-shadow:0 0 48px #9253ff52;animation:avatarFloat 5s ease-in-out infinite;position:relative}
 .avatar-ring:before{content:"";position:absolute;inset:-12px;border:1px solid #b07bff45;border-radius:50%;animation:ringPulse 3.5s ease-out infinite}
@@ -38,8 +38,8 @@ h1{font-size:clamp(43px,8vw,78px);line-height:1;letter-spacing:-3.4px;margin:0;f
 footer{text-align:center;padding:28px 0 38px;color:#7e768d;font-size:12px;border-top:1px solid #ffffff12;margin-top:20px}.footer-links{display:flex;justify-content:center;gap:20px;flex-wrap:wrap;margin-bottom:16px;color:#b3a9c2}
 .reveal{opacity:1;transform:none;animation:sectionEnter .65s ease both}.reveal.show{opacity:1;transform:none}@keyframes sectionEnter{from{opacity:.25;transform:translateY(12px)}to{opacity:1;transform:none}}.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));transform:translate(-50%,18px);opacity:0;background:#272039;border:1px solid #9873d4;color:#fff;padding:12px 17px;border-radius:13px;z-index:10;transition:.25s;pointer-events:none;font-size:12px;white-space:nowrap}.toast.on{opacity:1;transform:translate(-50%,0)}
 @keyframes avatarFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}@keyframes ringPulse{0%{transform:scale(.96);opacity:.65}100%{transform:scale(1.12);opacity:0}}@keyframes dotPulse{50%{box-shadow:0 0 0 8px #42e99a12,0 0 22px var(--green)}}
-@media(max-width:700px){.wrap{width:calc(100% - 28px)}header{height:68px}.nav{gap:12px;font-size:11px}.brand-mark{width:37px;height:37px}.brand{font-size:13px}.brand small{font-size:8px}.hero{padding-top:48px}.sourcebar{gap:8px;padding:10px}.source-symbol{width:37px;height:37px;flex-basis:37px}.copy-btn{padding:11px 12px;font-size:10px}.section{padding:25px 0 34px}.app-card{gap:11px;padding:12px;border-radius:17px}.app-icon{width:55px;height:55px;flex-basis:55px;border-radius:15px}.app-copy h3{font-size:14px}.app-copy p{font-size:11px;margin:5px 0 7px}.meta span{font-size:9px;padding:3px 5px}.download-btn{min-width:76px;padding:10px 9px;font-size:9px;gap:5px}.download-btn svg{width:14px;height:14px}.manager-grid{grid-template-columns:repeat(2,1fr)}.manager{justify-content:flex-start;padding:13px}.community{align-items:flex-start;flex-direction:column;padding:21px}.socials{gap:8px}.social{padding:10px 11px}}
-@media(max-width:390px){.nav{gap:8px;font-size:10px}.brand{gap:7px}.brand-mark{width:33px;height:33px}.app-card{gap:8px}.app-icon{width:48px;height:48px;flex-basis:48px}.download-btn{min-width:66px;padding:9px 7px}.meta span:nth-child(1){display:none}}
+@media(max-width:700px){.wrap{width:calc(100% - 28px)}header{height:68px}.nav{gap:12px;font-size:11px}.brand-logo{width:37px;height:37px;flex-basis:37px}.brand{font-size:13px}.brand small{font-size:8px}.hero{padding-top:48px}.sourcebar{gap:8px;padding:10px}.source-symbol{width:37px;height:37px;flex-basis:37px}.copy-btn{padding:11px 12px;font-size:10px}.section{padding:25px 0 34px}.app-card{gap:11px;padding:12px;border-radius:17px}.app-icon{width:55px;height:55px;flex-basis:55px;border-radius:15px}.app-copy h3{font-size:14px}.app-copy p{font-size:11px;margin:5px 0 7px}.meta span{font-size:9px;padding:3px 5px}.download-btn{min-width:76px;padding:10px 9px;font-size:9px;gap:5px}.download-btn svg{width:14px;height:14px}.manager-grid{grid-template-columns:repeat(2,1fr)}.manager{justify-content:flex-start;padding:13px}.community{align-items:flex-start;flex-direction:column;padding:21px}.socials{gap:8px}.social{padding:10px 11px}}
+@media(max-width:390px){.nav{gap:8px;font-size:10px}.brand{gap:7px}.brand-logo{width:33px;height:33px;flex-basis:33px}.app-card{gap:8px}.app-icon{width:48px;height:48px;flex-basis:48px}.download-btn{min-width:66px;padding:9px 7px}.meta span:nth-child(1){display:none}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}.reveal{opacity:1;transform:none}}
 
 .hero-actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:20px auto 0}
@@ -71,24 +71,23 @@ footer{text-align:center;padding:28px 0 38px;color:#7e768d;font-size:12px;border
 .hero-banner{width:min(100%,920px);margin:0 auto 26px;border:1px solid #6e72ff66;border-radius:22px;overflow:hidden;box-shadow:0 16px 55px #171bff38,0 0 35px #28dfff22;background:#080b1d}
 .hero-banner img{display:block;width:100%;height:auto;aspect-ratio:1600/875;object-fit:cover}
 @media(max-width:700px){.hero-banner{border-radius:15px;margin-bottom:20px}}
-\n.brand-banner{width:100%;margin:18px auto 0;border:1px solid #5b55a866;border-radius:22px;overflow:hidden;background:#080b1b;box-shadow:0 16px 48px #0007}.brand-banner img{display:block;width:100%;height:auto;aspect-ratio:1600/875;object-fit:cover}.brand-banner+main .hero{padding-top:35px}\n</style></head><body>
+</style></head><body>
 <div class="wrap">
 <header>
-<a class="brand" href="#top"><span class="brand-mark">B</span><span>BERUXBOSS<small>IOS REPOSITORY</small></span></a>
+<a class="brand" href="#top"><img class="brand-logo" src="assets/beruxboss-icon.png" alt="BeruXBoss logo"><span>BERUXBOSS<small>JAILBREAK REPOSITORY</small></span></a>
 <nav class="nav"><a href="#downloads">Tải IPA</a><a href="#esign">Tải ESign</a><a href="#sources">Nguồn</a><a href="#community">Liên kết hỗ trợ</a></nav>
 </header>
-<div class="brand-banner"><img src="assets/beruxboss-jailbreak-banner.svg" alt="BeruXBoss Jailbreak by BeruXBoss" fetchpriority="high"></div>
 <main id="top">
 <section class="hero">
 <div class="hero-banner"><img src="assets/beruxboss-jailbreak-banner.svg" alt="BeruXBoss Jailbreak by BeruXBoss" loading="eager"></div>
-<h1><span class="gradient">BeruXBoss</span> Jailbreak</h1>
-<p class="tagline">by BeruXBoss · iOS Repository &amp; Jailbreak Tools</p>
+<h1><span class="gradient">iOS</span> Repository</h1>
+<p class="tagline">BeruXBoss Jailbreak · by BeruXBoss</p>
 <div class="status"><span class="dot"></span> Repository đang hoạt động</div>
 <div class="sourcebar"><span class="source-symbol">↗</span><span class="source-url" id="repoUrl">https://beruxboss.github.io/</span><button class="copy-btn" id="copyBtn">SAO CHÉP</button></div>
 <div class="hero-actions">
 <a class="hero-action primary" href="#downloads">↓ &nbsp; KHO IPA · TẢI XUỐNG</a>
 <a class="hero-action" href="#esign">ESIGN ↗</a><a class="hero-action" href="#sources">＋ &nbsp; THÊM NGUỒN REPO</a>
-<a class="hero-action" href="#community">◎ &nbsp; CỘNG ĐỒNG</a>
+<a class="hero-action" href="#community">◎ &nbsp; LIÊN KẾT HỖ TRỢ</a>
 </div>
 </section>
 <section class="section reveal" id="downloads">
