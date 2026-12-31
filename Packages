@@ -1,0 +1,41 @@
+Package: com.jtis.cask3
+Architecture: iphoneos-arm64e
+Version: 1.0.3
+Section: Tweaks
+Maintainer: JTIS Repo
+Installed-Size: 840
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 14.0)
+Replaces: com.ryannair05.cask2
+Filename: ./debs/com.jtis.cask3_1.0.3_iphoneos-arm64e.deb
+Size: 315964
+MD5sum: 480de6963bab82f8ce7a18db9a7e9cc6
+SHA1: e999e928e3f35aab3f7da96c1b3966aa5add96dd
+SHA256: 834395007b4260d44d9a8f43dc0f7c153ebe7a0b933ef12d371bc781193462b8
+SHA512: 9289768871846e08e432e60d7d8c1132f52f85f56b6f11b84126adfc517f1c50db2222736c8c7831dd4190f95e4b98d5a332a961c035b6fa965907a2f1d7792d
+Description: Cask 3 mang hiệu ứng cuộn bảng động đến toàn bộ iOS 14 trở lên. Với các phiên bản iOS thấp hơn, hãy thử dùng Cask gốc của Ryan Petrich hoặc Cask 2.
+Tag: compatible_min::ios14.0
+Author: Ryan Nair <ryannairtweaks@gmail.com>
+Name: Cask 3 (Roothide)
+Icon: https://jtisvn.github.io/sectionIcons/Cask3.png
+SileoDepiction: https://jtisvn.github.io/sileodepictions/Cask3.json
+
+Package: com.jtis.axon
+Architecture: iphoneos-arm64e
+Version: 1.5.5
+Section: Tweaks
+Maintainer: JTISVN Repo
+Installed-Size: 692
+Depends: mobilesubstrate, firmware (>= 11.0)
+Conflicts: io.ominousness.stackxi, com.thomasfinch.priorityhub, com.ioscreatix.intelixbeta, com.ioscreatix.intelix, com.spiritoflogic.ncunify, com.spiritoflogic.unifyx, com.hidan.nclink10, org.coolstar.ventana-modern, org.coolstar.ventana, org.s1ris.spinxi, com.hk.axon.cn.rl, com.hk.axon.cn, me.nepeta.axon, com.hk.axon, com.alias20.hk.axon, com.qms.axon
+Filename: ./debs/com.jtis.axon_1.5.5_iphoneos-arm64e.deb
+Size: 145480
+MD5sum: ed49762663b760f879e7613a82730cdf
+SHA1: 38b102db843df23bec7bbbf128e20b3b4d377d24
+SHA256: e2a7ca01b1fe3cb6a6cb89f3806ef223192236b65cc736ee0d6c7e3ceb775106
+SHA512: 051bb8372e7c7e9dab8b0ef987010e371d355714827c76f5986702a66da05bc6672901d00fce9cb7922d867abacb11f9b9696aecd9ff72498fbb787db40a0073
+Description: Gom nhóm thông báo trên màn hình khoá - Hỗ trợ IOS 15/16.
+Name: Axon (RootHide)
+Author: Nepeta & Baw Appie
+SileoDepiction: https://jtisvn.github.io/sileodepictions/Axon.json
+Icon: https://jtisvn.github.io/sectionIcons/Axon.png
