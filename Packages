@@ -2,7 +2,7 @@ Package: com.jtis.cask3
 Architecture: iphoneos-arm64e
 Version: 1.0.3
 Section: Tweaks
-Maintainer: JTIS Repo
+Maintainer: BeruXBoss
 Installed-Size: 840
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: firmware (>= 14.0)
@@ -17,7 +17,7 @@ Description: Cask 3 mang hiệu ứng cuộn bảng động đến toàn bộ iO
 Tag: compatible_min::ios14.0
 Author: Ryan Nair <ryannairtweaks@gmail.com>
 Name: Cask 3 (Roothide)
-Icon: https://jtisvn.github.io/sectionIcons/Cask3.png
+Icon: https://beruxboss.github.io/assets/Cask3.png
 SileoDepiction: https://jtisvn.github.io/sileodepictions/Cask3.json
 
 Package: com.jtis.axon
@@ -40,4 +40,4 @@ Name: Axon (Roothide)
 Author: Nepeta & daodao
 SileoDepiction: https://jtisvn.github.io/sileodepictions/Axon.json
 Depiction: https://jtisvn.github.io/depictions/Axon.html
-Icon: https://jtisvn.github.io/sectionIcons/Axon.png
+Icon: https://beruxboss.github.io/assets/Axon.png
