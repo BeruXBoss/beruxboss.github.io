@@ -83,7 +83,34 @@ body:after{content:"";position:fixed;inset:-35%;z-index:-1;pointer-events:none;b
 @keyframes ambientDrift{from{transform:translate3d(-1.5%,0,0) rotate(-2deg)}to{transform:translate3d(1.5%,1%,0) rotate(2deg)}}
 @keyframes bannerGlow{from{filter:saturate(.94) brightness(.96)}to{filter:saturate(1.12) brightness(1.06)}}
 @media(prefers-reduced-motion:reduce){body:after,.hero-banner img{animation:none!important}.reveal{opacity:1;transform:none;transition:none}}
-</style></head><body>
+</style>
+/* BeruXBoss polish pass — responsive, accessible and motion-safe */
+<style>
+:root{--glass:rgba(18,14,30,.78);--focus:#69e8f4}
+html{scroll-padding-top:92px}
+header{position:sticky;top:0;background:rgba(10,8,19,.78);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom-color:rgba(190,164,255,.16)}
+.nav a,.brand,.hero-action,.social,.manager,.download-btn,.copy-btn{outline-offset:4px}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--focus);outline-offset:4px}
+.hero{padding-top:clamp(38px,6vw,68px)}
+.hero-banner{box-shadow:0 20px 65px rgba(40,26,90,.36),0 0 0 1px rgba(105,232,244,.08)}
+.hero-banner img{object-position:center}
+.sourcebar{border-color:rgba(150,126,210,.26);background:linear-gradient(110deg,rgba(255,255,255,.075),rgba(255,255,255,.025))}
+.section{scroll-margin-top:92px}
+.app-card,.tool-card,.manager,.community,.donation-card{backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.app-card{border-color:rgba(195,169,255,.17)}
+.app-card:hover,.tool-card:hover{border-color:rgba(105,232,244,.48)}
+.download-btn,.hero-action.primary{background-image:linear-gradient(115deg,#276e91,#6746a3 62%,#984d9d)}
+.manager{min-height:104px}
+.social{border-color:rgba(195,169,255,.22)}
+.social:hover{box-shadow:0 8px 24px rgba(71,209,235,.12)}
+footer a:hover{color:var(--cyan)}
+.toast{backdrop-filter:blur(16px)}
+@media(max-width:700px){header{position:sticky;top:0}.nav{gap:clamp(7px,2vw,13px)}.hero-banner img{aspect-ratio:16/9}.section-head{align-items:flex-start;flex-direction:column}.section-note{margin-top:-8px}.app-card{align-items:center}.community{gap:16px}}
+@media(max-width:390px){.nav{font-size:9px}.nav a{white-space:nowrap}.brand small{letter-spacing:1.5px}}
+@media(hover:none){.app-card:hover,.hero-banner:hover,.manager:hover,.social:hover{transform:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
+</head><body>
 <div class="wrap">
 <header>
 <a class="brand" href="#top"><img class="brand-logo" src="assets/beruxboss-icon.png" alt="BeruXBoss logo"><span>BERUXBOSS<small>JAILBREAK REPOSITORY</small></span></a>
@@ -34707,7 +34734,7 @@ W59QpWEAAAAASUVORK5CYII=
 <div class="community"><div><p class="eyebrow">Stay connected</p><h2>Liên kết hỗ trợ</h2><p>Liên hệ trực tiếp, theo dõi thông báo và ủng hộ dự án BeruXBoss.</p></div>
 <div class="socials">
 <a class="social" href="https://t.me/beruxboss" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 4.2 18.3 20c-.2 1.1-.8 1.4-1.7.9l-4.7-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.8 8.8-8c.4-.3-.1-.5-.6-.2L6.2 14 1.6 12.6c-1-.3-1-1 .2-1.5L20 4c.9-.3 1.7.2 1.5 1.2Z"/></svg>Liên hệ Telegram ↗</a>
-<a class="social" href="https://t.me/jtisvn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 4.2 18.3 20c-.2 1.1-.8 1.4-1.7.9l-4.7-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.8 8.8-8c.4-.3-.1-.5-.6-.2L6.2 14 1.6 12.6c-1-.3-1-1 .2-1.5L20 4c.9-.3 1.7.2 1.5 1.2Z"/></svg>Kênh thông báo JTISVN ↗</a>
+
 <a class="social" href="#support"><span aria-hidden="true">♥</span>Ủng hộ tôi · QR ↗</a>
 </div></div>
 </section>
