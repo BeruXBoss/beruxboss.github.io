@@ -68,9 +68,9 @@ footer{text-align:center;padding:28px 0 38px;color:#7e768d;font-size:12px;border
 @keyframes heartFloat{0%,100%{transform:translateY(0) scale(.85);opacity:.45}50%{transform:translateY(-15px) scale(1.12);opacity:1}}
 @media(max-width:700px){.manager{min-height:84px;padding:12px;gap:11px}.manager-icon{width:50px;height:50px;flex-basis:50px;border-radius:14px}.manager-text b{font-size:14px}.manager-text small{font-size:7px}.manager-arrow{font-size:18px}}
 
-.hero-banner{width:min(100%,920px);margin:0 auto 26px;border:1px solid #6e72ff66;border-radius:22px;overflow:hidden;box-shadow:0 16px 55px #171bff38,0 0 35px #28dfff22;background:#080b1d}
+.hero-banner{width:min(100%,920px);margin:0 auto 26px;border:1px solid #6e72ff66;border-radius:24px;overflow:hidden;isolation:isolate;clip-path:inset(0 round 24px);box-shadow:0 16px 55px #171bff38,0 0 35px #28dfff22;background:#080b1d}\n.hero-banner img{display:block;width:100%;height:auto;aspect-ratio:1600/875;object-fit:cover;border-radius:inherit;overflow:hidden}
 .hero-banner img{display:block;width:100%;height:auto;aspect-ratio:1600/875;object-fit:cover}
-@media(max-width:700px){.hero-banner{border-radius:15px;margin-bottom:20px}}
+@media(max-width:700px){.hero-banner{border-radius:16px;clip-path:inset(0 round 16px);margin-bottom:20px}.hero-banner img{border-radius:inherit}}
 
 /* BeruXBoss motion layer */
 body:after{content:"";position:fixed;inset:-35%;z-index:-1;pointer-events:none;background:radial-gradient(circle at 20% 25%,#26dfff12,transparent 24%),radial-gradient(circle at 78% 65%,#a34cff18,transparent 27%);animation:ambientDrift 22s ease-in-out infinite alternate}
@@ -113,7 +113,7 @@ footer a:hover{color:var(--cyan)}
 </head><body>
 <div class="wrap">
 <header>
-<a class="brand" href="#top"><img class="brand-logo" src="assets/beruxboss-avatar.jpg" alt="BeruXBoss avatar"><span>BERUXBOSS<small>JAILBREAK REPOSITORY</small></span></a>
+<a class="brand" href="#top"><img class="brand-logo" src="assets/beruxboss-icon.png" alt="BeruXBoss avatar"><span>BERUXBOSS<small>JAILBREAK REPOSITORY</small></span></a>
 <nav class="nav"><a href="#downloads">Tải IPA</a><a href="#esign">Tải ESign</a><a href="#sources">Nguồn</a><a href="#community">Liên kết hỗ trợ</a></nav>
 </header>
 <main id="top">
