@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<repo>
+  <footerlinks>
+    <link>
+      <name>Liên hệ tôi ở Telegram</name>
+      <url>https://t.me/beruxboss</url>
+      <iconclass>fa-brands fa-telegram</iconclass>
+    </link>
+    <link>
+      <name>Kênh thông báo JTISVN</name>
+      <url>https://t.me/jtisvn</url>
+      <iconclass>fa-brands fa-telegram</iconclass>
+    </link>
+    <link>
+      <name>Ủng hộ tôi · QR</name>
+      <url>https://beruxboss.github.io/#support</url>
+      <iconclass>fa-solid fa-heart</iconclass>
+    </link>
+  </footerlinks>
+</repo>

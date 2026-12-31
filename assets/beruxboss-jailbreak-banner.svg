@@ -1,48 +1,44 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 875" role="img" aria-labelledby="title desc">
-<title id="title">BeruXBoss Jailbreak by BeruXBoss</title><desc id="desc">Neon cyan and violet jailbreak technology banner.</desc>
+<title id="title">BeruXBoss Jailbreak by BeruXBoss</title>
+<desc id="desc">BeruXBoss Jailbreak repository banner with a neon shield emblem and iOS jailbreak development motifs.</desc>
 <defs>
- <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#050a19"/><stop offset=".5" stop-color="#11102d"/><stop offset="1" stop-color="#080817"/></linearGradient>
- <linearGradient id="neon" x2="1"><stop stop-color="#22e5ff"/><stop offset=".52" stop-color="#8c63ff"/><stop offset="1" stop-color="#e35bff"/></linearGradient>
- <linearGradient id="metal" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".55" stop-color="#c7e7ff"/><stop offset="1" stop-color="#7c8eae"/></linearGradient>
- <radialGradient id="moon"><stop stop-color="#d8eaff" stop-opacity=".9"/><stop offset="1" stop-color="#8f9cff" stop-opacity=".04"/></radialGradient>
- <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
- <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#38cfff" stroke-opacity=".14"/></pattern>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071326"/><stop offset=".52" stop-color="#10132c"/><stop offset="1" stop-color="#211039"/></linearGradient>
+ <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#38e8ff"/><stop offset=".52" stop-color="#8c75ff"/><stop offset="1" stop-color="#f071d8"/></linearGradient>
+ <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".55" stop-color="#d6e8ff"/><stop offset="1" stop-color="#8296bc"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#37dfff" stop-opacity=".34"/><stop offset="1" stop-color="#37dfff" stop-opacity="0"/></radialGradient>
+ <filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="10" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#75dfff" stroke-opacity=".09" stroke-width="1"/></pattern>
 </defs>
 <rect width="1600" height="875" fill="url(#bg)"/><rect width="1600" height="875" fill="url(#grid)"/>
-<circle cx="800" cy="210" r="205" fill="url(#moon)"/>
-<g fill="none" stroke="url(#neon)" stroke-width="5" opacity=".8" filter="url(#glow)">
- <path d="M0 110h170v95h145M1600 95h-180v100h-150M0 620h230v-70h130M1600 625h-220v-80h-140"/>
- <path d="M90 0v95h80M1500 0v115h-80M60 400h95v-65h65M1540 400h-95v-65h-65"/>
+<ellipse cx="800" cy="385" rx="560" ry="390" fill="url(#halo)"/>
+<g fill="none" stroke="url(#neon)" stroke-width="4" opacity=".55">
+ <path d="M0 170h250v100h150m1200-120h-240v120h-160M0 650h230v-85h175m1195 95h-220v-95h-175"/>
+ <path d="M120 0v115h120m1240-115v120h-120M40 430h120v-80h100m1300 80h-120v-80h-100"/>
 </g>
-<g opacity=".35" fill="none" stroke="#75dfff" stroke-width="3">
- <rect x="70" y="130" width="320" height="190" rx="22"/><path d="M70 180h320M105 155h14m22 0h14m22 0h14"/>
- <rect x="1210" y="135" width="320" height="190" rx="22"/><path d="M1210 185h320"/>
- <path d="M120 220h180m-180 35h140m-140 35h205M1260 225h210m-210 35h160m-160 35h190"/>
+<g opacity=".26" fill="none" stroke="#8edfff" stroke-width="3">
+ <rect x="82" y="190" width="300" height="185" rx="20"/><path d="M82 238h300M120 275h210m-210 38h160"/>
+ <rect x="1218" y="190" width="300" height="185" rx="20"/><path d="M1218 238h300M1255 275h220m-220 38h170"/>
+ <rect x="100" y="560" width="210" height="118" rx="18"/><rect x="1290" y="560" width="210" height="118" rx="18"/>
 </g>
-<g opacity=".55" fill="#b8e9ff" font-family="monospace" font-size="24"><text x="110" y="215">apt update</text><text x="110" y="252">apt install tweak</text><text x="110" y="289">dpkg -i *.deb</text><text x="1260" y="225">ROOTLESS / ROOTFUL</text><text x="1260" y="265">iOS TWEAKS</text><text x="1260" y="305">TOOLS &amp; REPOS</text></g>
-<g transform="translate(800 255)" filter="url(#glow)" fill="#080a1c" stroke="url(#neon)" stroke-width="7">
- <path d="M-250 80Q-310-90-120-155L0-220 120-155Q310-90 250 80L190 180H-190Z" opacity=".92"/>
- <path d="M-120-90 0-155 120-90 190 20 80 105H-80L-190 20Z" fill="#10132b" stroke="#93a8ff" stroke-width="4"/>
- <path d="M-70 5Q0-45 70 5L95 95H-95Z" fill="#070b18" stroke="#32dfff" stroke-width="4"/>
- <path d="M-220 90 0 155 220 90" fill="none" stroke="#a17aff" stroke-width="5"/>
+<g fill="#b9eaff" font-family="monospace" font-size="22" opacity=".5">
+ <text x="115" y="285">apt update</text><text x="115" y="322">apt install tweak</text><text x="1250" y="285">ROOTLESS / ROOTHide</text><text x="1250" y="322">iOS TOOLS &amp; TWEAKS</text>
 </g>
-<g transform="translate(800 375)" fill="none" stroke="url(#neon)" stroke-width="8" filter="url(#glow)">
- <path d="M-65-10v-75a65 65 0 0 1 130 0v75"/><rect x="-90" y="-10" width="180" height="130" rx="20" fill="#0a1024" fill-opacity=".9"/>
- <circle cy="48" r="15" fill="#7cecff" stroke="none"/><path d="M0 60v27"/>
+<g transform="translate(800 292)" filter="url(#glow)">
+ <path d="M0-205 150-145 138 48Q126 156 0 218Q-126 156-138 48L-150-145Z" fill="#09172e" stroke="url(#neon)" stroke-width="9"/>
+ <path d="M0-165 112-120 102 42Q92 124 0 174Q-92 124-102 42L-112-120Z" fill="#111e3b" stroke="#8bdfff" stroke-opacity=".8" stroke-width="3"/>
+ <path d="M-44-78v165" stroke="#dffaff" stroke-width="23" stroke-linecap="round"/>
+ <path d="M-42-78h73a47 47 0 0 1 0 94h-73m0 0h86a48 48 0 0 1 0 96h-86" fill="none" stroke="url(#neon)" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+ <circle cx="85" cy="91" r="13" fill="#e8faff"/><path d="M85 104v28" stroke="#e8faff" stroke-width="8" stroke-linecap="round"/>
 </g>
-<g font-family="Arial,Helvetica,sans-serif" font-weight="900" text-anchor="middle">
- <text x="800" y="510" font-size="112" letter-spacing="-5" fill="#000" stroke="#02040d" stroke-width="22" paint-order="stroke">BeruXBoss Jailbreak</text>
- <text x="800" y="510" font-size="112" letter-spacing="-5" fill="url(#metal)" stroke="url(#neon)" stroke-width="2" paint-order="stroke" filter="url(#glow)">BeruXBoss Jailbreak</text>
- <path d="M465 552H1135" stroke="url(#neon)" stroke-width="4" filter="url(#glow)"/>
- <text x="800" y="615" font-size="47" letter-spacing="5" fill="#e6e2ff">by BeruXBoss</text>
+<g text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="900">
+ <text x="800" y="565" font-size="106" letter-spacing="-4" fill="#020611" stroke="#020611" stroke-width="20" paint-order="stroke">BeruXBoss Jailbreak</text>
+ <text x="800" y="565" font-size="106" letter-spacing="-4" fill="url(#silver)" stroke="url(#neon)" stroke-width="2" paint-order="stroke" filter="url(#glow)">BeruXBoss Jailbreak</text>
+ <path d="M440 606H1160" stroke="url(#neon)" stroke-width="4" filter="url(#glow)"/>
+ <text x="800" y="675" font-size="44" letter-spacing="8" fill="#e6eaff">by BeruXBoss</text>
+ <text x="800" y="740" font-size="22" letter-spacing="5" fill="#9fb6d6">iOS REPOSITORY  •  JAILBREAK TOOLS  •  TWEAKS</text>
 </g>
-<g transform="translate(380 690)" filter="url(#glow)">
- <g id="tile" fill="#0b142a" stroke="url(#neon)" stroke-width="5"><rect width="150" height="130" rx="26"/></g>
- <g transform="translate(25 28)" fill="none" stroke="#83edff" stroke-width="9"><path d="M0 25 50 0l50 25-50 25Z M0 25v48l50 28V50m50-25v48L50 101"/></g>
+<g fill="none" stroke="url(#neon)" stroke-width="5" opacity=".7" filter="url(#glow)">
+ <path d="M160 790h240m800 0h240"/><circle cx="430" cy="790" r="8" fill="#4deaff"/><circle cx="1170" cy="790" r="8" fill="#e477dd"/>
 </g>
-<g transform="translate(610 690)" filter="url(#glow)"><rect width="150" height="130" rx="26" fill="#0b142a" stroke="url(#neon)" stroke-width="5"/><circle cx="75" cy="65" r="34" fill="none" stroke="#c5b0ff" stroke-width="13"/><circle cx="75" cy="65" r="12" fill="#c5b0ff"/></g>
-<g transform="translate(840 690)" filter="url(#glow)"><rect width="150" height="130" rx="26" fill="#0b142a" stroke="url(#neon)" stroke-width="5"/><rect x="27" y="42" width="96" height="46" rx="23" fill="#43eaff"/><circle cx="98" cy="65" r="17" fill="#11102d"/></g>
-<g transform="translate(1070 690)" filter="url(#glow)"><rect width="150" height="130" rx="26" fill="#0b142a" stroke="url(#neon)" stroke-width="5"/><path d="M45 42h60v18h18v30h-18v18H45V90H27V60h18Z" fill="#c5a5ff"/></g>
-<g transform="translate(1300 690)" filter="url(#glow)"><rect width="150" height="130" rx="26" fill="#0b142a" stroke="url(#neon)" stroke-width="5"/><path d="m55 43 35 22-35 22m45 0h25" fill="none" stroke="#8deeff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></g>
-<path d="M0 845H1600" stroke="url(#neon)" stroke-width="5" opacity=".8" filter="url(#glow)"/>
+<rect x="0" y="860" width="1600" height="15" fill="url(#neon)" opacity=".85"/>
 </svg>
