@@ -111,6 +111,16 @@ footer a:hover{color:var(--cyan)}
 @media(hover:none){.app-card:hover,.hero-banner:hover,.manager:hover,.social:hover{transform:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 </style>
+
+<style>
+/* App support details — scoped to the five requested app cards */
+.app-links{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-top:8px}
+.app-links a{display:inline-flex;align-items:center;padding:5px 8px;border:1px solid rgba(105,232,244,.2);border-radius:8px;background:rgba(105,232,244,.06);color:#9deaf1;font-size:10px;font-weight:750;line-height:1.25;transition:background .2s,border-color .2s}
+.app-links a:hover{background:rgba(105,232,244,.13);border-color:rgba(105,232,244,.5)}
+.app-support-note{margin:8px 0 0!important;padding:8px 10px;border-left:2px solid #a879ff;border-radius:0 8px 8px 0;background:rgba(168,121,255,.07);color:#c8bfd6!important;font-size:10px!important;line-height:1.55!important}
+@media(max-width:390px){.meta span:first-child{display:inline-flex!important}}
+</style>
+
 </head><body>
 <div class="wrap">
 <header>
@@ -141,7 +151,8 @@ footer a:hover{color:var(--cyan)}
       <div class="app-copy">
         <div class="app-topline"><h3>Relaxin</h3><span class="version">v0.5.7</span></div>
         <p>Ứng dụng jailbreak / quản lý môi trường iOS.</p>
-        <div class="meta"><span>iOS 16.0 trở lên</span><span>IPA</span><span>35.5 MB</span></div>
+        <div class="meta"><span>iOS 16.1–18.7.1 / 26.0–26.0.1</span><span>IPA</span><span>35.5 MB</span></div>
+        <div class="app-links"><a href="https://relaxin.owngoal.dev" target="_blank" rel="noopener noreferrer">Homepage</a><a href="https://x.com/roothideDev" target="_blank" rel="noopener noreferrer">Hỗ trợ</a></div>
       </div>
       <a class="download-btn" href="downloads/Relaxin-v0.5.7.ipa" download="Relaxin-v0.5.7.ipa" aria-label="Tải Relaxin IPA">
         <span class="download-word">TẢI IPA</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0 4-4m-4 4-4-4M5 17v3h14v-3"/></svg>
@@ -24908,7 +24919,8 @@ Hvj/ACWUVku1kLz9AAAAAElFTkSuQmCC
       <div class="app-copy">
         <div class="app-topline"><h3>Cyanide</h3><span class="version">v1.42.0</span></div>
         <p>Cyanide Controls — tiện ích điều khiển dành cho iOS.</p>
-        <div class="meta"><span>iOS 16.0 trở lên</span><span>IPA</span><span>7.0 MB</span></div>
+        <div class="meta"><span>iOS/iPadOS 17.0–18.7.1 / 26.0–26.0.1</span><span>IPA</span><span>7.0 MB</span></div>
+        <p class="app-support-note">Không hỗ trợ: iOS 16.x trở xuống, 18.7.2–25.x và 26.1 trở lên. Không hỗ trợ iPhone 17 series (A19 / A19 Pro) và M5 do Memory Integrity Enforcement chặn exploit.</p><div class="app-links"><a href="https://github.com/kolbicz/Cyanide" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://x.com/_kolbicz" target="_blank" rel="noopener noreferrer">Hỗ trợ</a></div>
       </div>
       <a class="download-btn" href="downloads/Cyanide-1.42.0.ipa" download="Cyanide-1.42.0.ipa" aria-label="Tải Cyanide IPA">
         <span class="download-word">TẢI IPA</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0 4-4m-4 4-4-4M5 17v3h14v-3"/></svg>
@@ -24921,7 +24933,7 @@ Hvj/ACWUVku1kLz9AAAAAElFTkSuQmCC
       <div class="app-copy">
         <div class="app-topline"><h3>Filza</h3><span class="version">v4.0</span></div>
         <p>Trình quản lý tệp cho iOS.</p>
-        <div class="meta"><span>iOS 7.0 trở lên</span><span>IPA</span><span>13.4 MB</span></div>
+        <div class="meta"><span>iOS 18.7.1 trở xuống / iOS 26.0–27 beta</span><span>IPA</span><span>13.4 MB</span></div>
       </div>
       <a class="download-btn" href="downloads/FilzaJailed.ipa" download="FilzaJailed.ipa" aria-label="Tải Filza IPA">
         <span class="download-word">TẢI IPA</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0 4-4m-4 4-4-4M5 17v3h14v-3"/></svg>
@@ -29921,7 +29933,7 @@ qD/oH23w9v8BZAq9cnnJ6UkAAAAASUVORK5CYII=
       <div class="app-copy">
         <div class="app-topline"><h3>Kaisel Integrity Check</h3><span class="version">v1.4.1</span></div>
         <p>Công cụ kiểm tra tính toàn vẹn môi trường thiết bị.</p>
-        <div class="meta"><span>iOS 15.0 trở lên</span><span>Unsigned IPA</span><span>0.9 MB</span></div>
+        <div class="meta"><span>iOS Support All</span><span>Unsigned IPA</span><span>0.9 MB</span></div>
       </div>
       <a class="download-btn" href="downloads/KaiselIntegrityCheck-1.4.1-unsigned.ipa" download="KaiselIntegrityCheck-1.4.1-unsigned.ipa" aria-label="Tải Kaisel Integrity Check IPA">
         <span class="download-word">TẢI IPA</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0 4-4m-4 4-4-4M5 17v3h14v-3"/></svg>
@@ -34693,7 +34705,7 @@ W59QpWEAAAAASUVORK5CYII=
       <div class="app-copy">
         <div class="app-topline"><h3>Kaisel JB Check</h3><span class="version">v1.4.1</span></div>
         <p>Công cụ kiểm tra trạng thái jailbreak.</p>
-        <div class="meta"><span>iOS 15.0 trở lên</span><span>Unsigned IPA</span><span>0.8 MB</span></div>
+        <div class="meta"><span>iOS Support All</span><span>Unsigned IPA</span><span>0.8 MB</span></div>
       </div>
       <a class="download-btn" href="downloads/KaiselJBCheck-1.4.1-unsigned.ipa" download="KaiselJBCheck-1.4.1-unsigned.ipa" aria-label="Tải Kaisel JB Check IPA">
         <span class="download-word">TẢI IPA</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0 4-4m-4 4-4-4M5 17v3h14v-3"/></svg>
